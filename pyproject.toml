@@ -1,5 +1,5 @@
 [project]
-name = "jlens-playground"
+name = "j-space-chatbot"
 version = "0.1.0"
 description = "Type a question, see what a language model is internally disposed to say — a friendly playground for Anthropic's Jacobian lens."
 readme = "README.md"

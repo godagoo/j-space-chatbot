@@ -35,16 +35,16 @@ The fastest way is with [`uv`](https://docs.astral.sh/uv/) (a modern Python
 package manager):
 
 ```bash
-git clone https://github.com/godagoo/jlens-playground.git
-cd jlens-playground
+git clone https://github.com/godagoo/j-space-chatbot.git
+cd j-space-chatbot
 uv sync          # installs everything, including Anthropic's jlens from GitHub
 ```
 
 Prefer plain pip? A virtual environment + `pip install -e .` works too:
 
 ```bash
-git clone https://github.com/godagoo/jlens-playground.git
-cd jlens-playground
+git clone https://github.com/godagoo/j-space-chatbot.git
+cd j-space-chatbot
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e .
 ```
