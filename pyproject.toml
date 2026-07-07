@@ -1,0 +1,20 @@
+[project]
+name = "jlens-playground"
+version = "0.1.0"
+description = "Type a question, see what a language model is internally disposed to say — a friendly playground for Anthropic's Jacobian lens."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    # Anthropic's Jacobian lens, installed straight from GitHub (not vendored).
+    "jlens @ git+https://github.com/anthropics/jacobian-lens.git",
+    "torch",
+    "transformers>=5.5",
+]
+
+[tool.setuptools]
+py-modules = ["ask"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"

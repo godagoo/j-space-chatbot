@@ -1,0 +1,16 @@
+# generated slice pages
+slices/
+
+# python / uv
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.uv/
+uv.lock
+
+# model / lens checkpoints if anyone saves them locally
+*.pt
+
+# os
+.DS_Store
